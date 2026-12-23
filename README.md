@@ -19,7 +19,7 @@
 - 「看例子變變看」54 題，改編自 [ARC-AGI](https://github.com/fchollet/ARC-AGI)（Apache 2.0）、[Mini-ARC](https://github.com/ksb21ST/Mini-ARC)（Apache 2.0）、[ConceptARC](https://github.com/victorvikram/ConceptARC)（MIT）。配色改過，選項是另外做的。
 - 「九宮格圖案」34 題來自 [MaRs-IB](https://osf.io/g96f4/)：Chierchia, Fuhrmann et al. (2019), *Royal Society Open Science* 6(10):190232，CC BY-NC 3.0，**只能非商業使用**。圖片合併、換底色、黃色調深、選項重排。
 - 字型 Noto Sans CJK TC（SIL Open Font License 1.1），只保留用到的字。
-- 授權全文在 `LICENSE-*.txt`。
+- 授權全文在 `licenses/`。
 
 ## 檔案
 `index.html` 是遊戲本體，`d1.js`…`d5.js` 是圖片、聲音和字型（切成小檔），`sw.js` 負責離線。
